@@ -1,0 +1,17 @@
+// 32 bit set less than
+
+module less_than_32bit(output slt, input [31:0] a, input [31:0] b);
+    wire [31:0] result;
+    wire c_out;
+
+    // Subtract b from a
+    cla_sub_32bit subtractor(result, c_out, a, b, 1'b0);
+
+    // If the result is negative then a < b
+    always @(*) begin
+        if(result[31] == 1'b1)
+            slt = 1'b1;
+        else
+            slt = 1'b0;
+    end
+endmodule

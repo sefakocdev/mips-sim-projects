@@ -1,0 +1,40 @@
+// partial full adder testbench
+
+module cla_adder_4bit_testbench();
+
+	reg a;
+	reg b;
+	reg c_in;
+	wire result, prop, gen;
+	
+	parameter TIME_DELAY = 5;
+	partial_full_adder pfa0(result, prop, gen, a, b, c_in);
+	
+	initial begin
+		#0 a=0; b=0; c_in=0;
+		#TIME_DELAY $display("partial full adder -> time: %0t,  %d + %d (c_in=%d) => r=%d, p=%d, g=%d", $time, a, b, c_in, result, prop, gen);
+		
+		#TIME_DELAY a=0; b=0; c_in=1;
+		#TIME_DELAY $display("partial full adder -> time: %0t, %d + %d (c_in=%d) => r=%d, p=%d, g=%d", $time, a, b, c_in, result, prop, gen);
+		
+		#TIME_DELAY a=0; b=1; c_in=0;
+		#TIME_DELAY $display("partial full adder -> time: %0t, %d + %d (c_in=%d) => r=%d, p=%d, g=%d", $time, a, b, c_in, result, prop, gen);
+		
+		#TIME_DELAY a=0; b=1; c_in=1;
+		#TIME_DELAY $display("partial full adder -> time: %0t, %d + %d (c_in=%d) => r=%d, p=%d, g=%d", $time, a, b, c_in, result, prop, gen);
+		
+		#TIME_DELAY a=1; b=0; c_in=0;
+		#TIME_DELAY $display("partial full adder -> time: %0t, %d + %d (c_in=%d) => r=%d, p=%d, g=%d", $time, a, b, c_in, result, prop, gen);
+		
+		#TIME_DELAY a=1; b=0; c_in=1;
+		#TIME_DELAY $display("partial full adder -> time: %0t, %d + %d (c_in=%d) => r=%d, p=%d, g=%d", $time, a, b, c_in, result, prop, gen);
+		
+		#TIME_DELAY a=1; b=1; c_in=0;
+		#TIME_DELAY $display("partial full adder -> time: %0t, %d + %d (c_in=%d) => r=%d, p=%d, g=%d", $time, a, b, c_in, result, prop, gen);
+		
+		#TIME_DELAY a=1; b=1; c_in=1;
+		#TIME_DELAY $display("partial full adder -> time: %0t, %d + %d (c_in=%d) => r=%d, p=%d, g=%d", $time, a, b, c_in, result, prop, gen);
+	end
+
+
+endmodule

@@ -1,0 +1,12 @@
+
+State Machine - |alu|mod_fsm:mod32|mod_cu:control|next_state
+Name next_state.SUB next_state.SMALL next_state.COMP 
+next_state.SUB 0 0 0 
+next_state.COMP 1 0 1 
+next_state.SMALL 1 1 0 
+
+State Machine - |alu|mod_fsm:mod32|mod_cu:control|curr_state
+Name curr_state.SUB curr_state.SMALL curr_state.COMP 
+curr_state.SUB 0 0 0 
+curr_state.COMP 1 0 1 
+curr_state.SMALL 1 1 0 

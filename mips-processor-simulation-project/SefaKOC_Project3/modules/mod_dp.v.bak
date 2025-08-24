@@ -1,0 +1,7 @@
+// Mod datapath
+
+
+module mod_dp(output [31:0]result, input [31:0]a, input [31:0]b);
+	
+	
+endmodule

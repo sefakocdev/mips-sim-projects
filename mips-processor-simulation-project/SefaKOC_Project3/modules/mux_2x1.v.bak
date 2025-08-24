@@ -1,0 +1,18 @@
+
+module mux_2x1(R,A,B,S);
+
+
+input A,B;
+input S;
+output R; 
+
+wire notS;
+wire AandNotS,BandS;
+
+
+not not1(notS,S);
+and and1(AandNotS,A,notS);
+and and2(BandS,B,S);
+or result(R,AandNotS,BandS);
+
+endmodule

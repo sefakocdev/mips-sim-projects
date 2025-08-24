@@ -1,0 +1,31 @@
+transcript on
+if {[file exists rtl_work]} {
+	vdel -lib rtl_work -all
+}
+vlib rtl_work
+vmap work rtl_work
+
+vlog -vlog01compat -work work +incdir+C:/Users/kocse/Desktop/dccsda/SefaKOC_1901042663_HW2/modules {C:/Users/kocse/Desktop/dccsda/SefaKOC_1901042663_HW2/modules/and_32bit.v}
+vlog -vlog01compat -work work +incdir+C:/Users/kocse/Desktop/dccsda/SefaKOC_1901042663_HW2/modules {C:/Users/kocse/Desktop/dccsda/SefaKOC_1901042663_HW2/modules/or_32bit.v}
+vlog -vlog01compat -work work +incdir+C:/Users/kocse/Desktop/dccsda/SefaKOC_1901042663_HW2/modules {C:/Users/kocse/Desktop/dccsda/SefaKOC_1901042663_HW2/modules/xor_32bit.v}
+vlog -vlog01compat -work work +incdir+C:/Users/kocse/Desktop/dccsda/SefaKOC_1901042663_HW2/modules {C:/Users/kocse/Desktop/dccsda/SefaKOC_1901042663_HW2/modules/nor_32bit.v}
+vlog -vlog01compat -work work +incdir+C:/Users/kocse/Desktop/dccsda/SefaKOC_1901042663_HW2/modules {C:/Users/kocse/Desktop/dccsda/SefaKOC_1901042663_HW2/modules/cla_adder_4bit.v}
+vlog -vlog01compat -work work +incdir+C:/Users/kocse/Desktop/dccsda/SefaKOC_1901042663_HW2/modules {C:/Users/kocse/Desktop/dccsda/SefaKOC_1901042663_HW2/modules/cla_adder_32bit.v}
+vlog -vlog01compat -work work +incdir+C:/Users/kocse/Desktop/dccsda/SefaKOC_1901042663_HW2/modules {C:/Users/kocse/Desktop/dccsda/SefaKOC_1901042663_HW2/modules/cla_sub_32bit.v}
+vlog -vlog01compat -work work +incdir+C:/Users/kocse/Desktop/dccsda/SefaKOC_1901042663_HW2/modules {C:/Users/kocse/Desktop/dccsda/SefaKOC_1901042663_HW2/modules/mod_cu.v}
+vlog -vlog01compat -work work +incdir+C:/Users/kocse/Desktop/dccsda/SefaKOC_1901042663_HW2/modules {C:/Users/kocse/Desktop/dccsda/SefaKOC_1901042663_HW2/modules/mod_dp.v}
+vlog -vlog01compat -work work +incdir+C:/Users/kocse/Desktop/dccsda/SefaKOC_1901042663_HW2/modules {C:/Users/kocse/Desktop/dccsda/SefaKOC_1901042663_HW2/modules/less_than_32bit.v}
+vlog -vlog01compat -work work +incdir+C:/Users/kocse/Desktop/dccsda/SefaKOC_1901042663_HW2/modules {C:/Users/kocse/Desktop/dccsda/SefaKOC_1901042663_HW2/modules/alu.v}
+vlog -vlog01compat -work work +incdir+C:/Users/kocse/Desktop/dccsda/SefaKOC_1901042663_HW2/modules {C:/Users/kocse/Desktop/dccsda/SefaKOC_1901042663_HW2/modules/mux_2x1.v}
+vlog -vlog01compat -work work +incdir+C:/Users/kocse/Desktop/dccsda/SefaKOC_1901042663_HW2/modules {C:/Users/kocse/Desktop/dccsda/SefaKOC_1901042663_HW2/modules/mux32_2x1.v}
+vlog -vlog01compat -work work +incdir+C:/Users/kocse/Desktop/dccsda/SefaKOC_1901042663_HW2/modules {C:/Users/kocse/Desktop/dccsda/SefaKOC_1901042663_HW2/modules/mux32_8x1.v}
+vlog -vlog01compat -work work +incdir+C:/Users/kocse/Desktop/dccsda/SefaKOC_1901042663_HW2/modules {C:/Users/kocse/Desktop/dccsda/SefaKOC_1901042663_HW2/modules/mod_fsm.v}
+
+vlog -vlog01compat -work work +incdir+C:/Users/kocse/Desktop/dccsda/SefaKOC_1901042663_HW2/modules {C:/Users/kocse/Desktop/dccsda/SefaKOC_1901042663_HW2/modules/alu_testbench.v}
+
+vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work -voptargs="+acc"  alu_testbench
+
+add wave *
+view structure
+view signals
+run -all

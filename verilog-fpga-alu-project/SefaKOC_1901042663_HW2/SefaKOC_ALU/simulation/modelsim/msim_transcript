@@ -1,0 +1,214 @@
+# Reading pref.tcl
+# do myProject1_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Copying S:/Quartus/modelsim_ase/win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules {C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/and_32bit.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 03:56:36 on Dec 10,2023
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules" C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/and_32bit.v 
+# -- Compiling module and_32bit
+# 
+# Top level modules:
+# 	and_32bit
+# End time: 03:56:36 on Dec 10,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules {C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/or_32bit.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 03:56:36 on Dec 10,2023
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules" C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/or_32bit.v 
+# -- Compiling module or_32bit
+# 
+# Top level modules:
+# 	or_32bit
+# End time: 03:56:36 on Dec 10,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules {C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/xor_32bit.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 03:56:36 on Dec 10,2023
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules" C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/xor_32bit.v 
+# -- Compiling module xor_32bit
+# 
+# Top level modules:
+# 	xor_32bit
+# End time: 03:56:36 on Dec 10,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules {C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/nor_32bit.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 03:56:36 on Dec 10,2023
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules" C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/nor_32bit.v 
+# -- Compiling module nor_32bit
+# 
+# Top level modules:
+# 	nor_32bit
+# End time: 03:56:36 on Dec 10,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules {C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/cla_adder_4bit.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 03:56:36 on Dec 10,2023
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules" C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/cla_adder_4bit.v 
+# -- Compiling module cla_adder_4bit
+# 
+# Top level modules:
+# 	cla_adder_4bit
+# End time: 03:56:36 on Dec 10,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules {C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/cla_adder_32bit.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 03:56:36 on Dec 10,2023
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules" C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/cla_adder_32bit.v 
+# -- Compiling module cla_adder_32bit
+# 
+# Top level modules:
+# 	cla_adder_32bit
+# End time: 03:56:36 on Dec 10,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules {C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/cla_sub_32bit.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 03:56:36 on Dec 10,2023
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules" C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/cla_sub_32bit.v 
+# -- Compiling module cla_sub_32bit
+# 
+# Top level modules:
+# 	cla_sub_32bit
+# End time: 03:56:36 on Dec 10,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules {C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mod_cu.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 03:56:36 on Dec 10,2023
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules" C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mod_cu.v 
+# -- Compiling module mod_cu
+# 
+# Top level modules:
+# 	mod_cu
+# End time: 03:56:37 on Dec 10,2023, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules {C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mod_dp.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 03:56:37 on Dec 10,2023
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules" C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mod_dp.v 
+# -- Compiling module mod_dp
+# 
+# Top level modules:
+# 	mod_dp
+# End time: 03:56:37 on Dec 10,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules {C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/less_than_32bit.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 03:56:37 on Dec 10,2023
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules" C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/less_than_32bit.v 
+# -- Compiling module less_than_32bit
+# 
+# Top level modules:
+# 	less_than_32bit
+# End time: 03:56:37 on Dec 10,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules {C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/alu.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 03:56:37 on Dec 10,2023
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules" C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/alu.v 
+# -- Compiling module alu
+# 
+# Top level modules:
+# 	alu
+# End time: 03:56:37 on Dec 10,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules {C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mux_2x1.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 03:56:37 on Dec 10,2023
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules" C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mux_2x1.v 
+# -- Compiling module mux_2x1
+# 
+# Top level modules:
+# 	mux_2x1
+# End time: 03:56:37 on Dec 10,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules {C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mux32_2x1.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 03:56:37 on Dec 10,2023
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules" C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mux32_2x1.v 
+# -- Compiling module mux32_2x1
+# 
+# Top level modules:
+# 	mux32_2x1
+# End time: 03:56:37 on Dec 10,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules {C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mux32_8x1.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 03:56:37 on Dec 10,2023
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules" C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mux32_8x1.v 
+# -- Compiling module mux32_8x1
+# 
+# Top level modules:
+# 	mux32_8x1
+# End time: 03:56:37 on Dec 10,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules {C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mod_fsm.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 03:56:37 on Dec 10,2023
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules" C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mod_fsm.v 
+# -- Compiling module mod_fsm
+# 
+# Top level modules:
+# 	mod_fsm
+# End time: 03:56:37 on Dec 10,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules {C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/alu_testbench.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 03:56:37 on Dec 10,2023
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules" C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/alu_testbench.v 
+# -- Compiling module alu_testbench
+# 
+# Top level modules:
+# 	alu_testbench
+# End time: 03:56:37 on Dec 10,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work -voptargs="+acc"  alu_testbench
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work -voptargs=""+acc"" alu_testbench 
+# Start time: 03:56:37 on Dec 10,2023
+# Loading work.alu_testbench
+# Loading work.alu
+# Loading work.and_32bit
+# Loading work.or_32bit
+# Loading work.xor_32bit
+# Loading work.nor_32bit
+# Loading work.less_than_32bit
+# Loading work.cla_sub_32bit
+# Loading work.cla_adder_32bit
+# Loading work.cla_adder_4bit
+# Loading work.mod_fsm
+# Loading work.mod_cu
+# Loading work.mod_dp
+# Loading work.mux32_8x1
+# Loading work.mux32_2x1
+# Loading work.mux_2x1
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run -all
+# ALU AND -> time: 10, a=00000000000000000000000000011010, b=00000000000000000000000000001011, ALUop=000, result=00000000000000000000000000001010
+# ALU OR -> time: 20, a=00000000000000000000000000011010, b=00000000000000000000000000001011, ALUop=001, result=00000000000000000000000000011011
+# ALU XOR -> time: 30, a=00000000000000000000000000011010, b=00000000000000000000000000001011, ALUop=010, result=00000000000000000000000000010001
+# ALU NOR -> time: 40, a=00000000000000000000000000011010, b=00000000000000000000000000001011, ALUop=011, result=11111111111111111111111111100100
+# ALU LESS THAN -> time: 50, a=00000000000000000000000000011010, b=00000000000000000000000000001011, ALUop=100, result=00000000000000000000000000000000
+# ALU CLA ADD -> time: 60, a=00000000000000000000000000011010, b=00000000000000000000000000001011, ALUop=101, result=00000000000000000000000000100101
+# ALU CLA SUB -> time: 70, a=00000000000000000000000000011010, b=00000000000000000000000000001011, ALUop=110, result=00000000000000000000000000001111
+# ALU CLA MOD -> time: 575, a=00000000000000000000000000011010, b=00000000000000000000000000001011, ALUop=111, result=00000000000000000000000000000100
+# ALU LESS THAN -> time: 585, a=11111111111111111111111110110000, b=00000000000000000000000000001011, ALUop=100, result=00000000000000000000000000000001
+# ALU CLA SUB -> time: 595, a=00000000000000000000000000011010, b=11111111111111111111111110110000, ALUop=110, result=00000000000000000000000001101010
+# Break key hit
+# Break in Module mod_dp at C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mod_dp.v line 24
+# End time: 03:56:48 on Dec 10,2023, Elapsed time: 0:00:11
+# Errors: 0, Warnings: 0

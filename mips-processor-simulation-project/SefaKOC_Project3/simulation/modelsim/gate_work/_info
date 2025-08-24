@@ -1,0 +1,59 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/simulation/modelsim
+vmips
+Z1 !s110 1705637155
+!i10b 1
+!s100 4T2WgGO79zG6WboVc>gTY0
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IgHK];C89j3R>dF13^LO230
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1705637020
+8myProject1.vo
+FmyProject1.vo
+!i122 0
+L0 32 58
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1705637155.000000
+!s107 myProject1.vo|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+.|myProject1.vo|
+!i113 1
+Z6 o-vlog01compat -work work
+!s92 -vlog01compat -work work +incdir+.
+Z7 tCvgOpt 0
+vmips_testbench
+R1
+!i10b 1
+!s100 F^M2CIcnTbITL9ObPZ;2f0
+R2
+I@9`fL_UBg5Y6WI_K2409B1
+R3
+R0
+w1705620696
+8C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mips_testbench.v
+FC:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mips_testbench.v
+!i122 1
+L0 3 18
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mips_testbench.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules|C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mips_testbench.v|
+!i113 1
+R6
+!s92 -vlog01compat -work work +incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules
+R7

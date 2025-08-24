@@ -1,0 +1,33 @@
+// 32 bit alu testbench
+
+module alu_testbench();
+	
+  reg [31:0] a;
+  reg [31:0] b;
+  wire [31:0] result;
+  reg c_in;
+  wire c_out;
+
+  parameter TIME_DELAY = 5;
+
+  cla_adder_32bit cla0(result, c_out, a, b, c_in);
+
+  initial begin
+    #0 a = 0; b = 0; c_in = 1;
+    #TIME_DELAY $display("32bit CLA adder -> time: %0t,  %d + %d (c_in=%d) => result=%d, c_out=%d", $time, a, b, c_in, result, c_out);
+
+    #TIME_DELAY a = 876543210; b = 012345678; c_in = 0;
+    #TIME_DELAY $display("32bit CLA adder -> time: %0t,  %d + %d (c_in=%d) => result=%d, c_out=%d", $time, a, b, c_in, result, c_out);
+
+    #TIME_DELAY a = 29; b = -5; c_in = 0;
+    #TIME_DELAY $display("32bit CLA adder -> time: %0t,  29 + (-5) (c_in=%d) => result=%d, c_out=%d", $time, c_in, result, c_out);
+
+    #TIME_DELAY a = 4294967295; b = 1; c_in = 0;
+    #TIME_DELAY $display("32bit CLA adder -> time: %0t,  %d + %d (c_in=%d) => result=%d, c_out=%d", $time, a, b, c_in, result, c_out);
+
+    #TIME_DELAY a = 2147483647; b = 2147483648; c_in = 1;
+    #TIME_DELAY $display("32bit CLA adder -> time: %0t,  %d + %d (c_in=%d) => result=%d, c_out=%d", $time, a, b, c_in, result, c_out);
+
+  end
+
+endmodule

@@ -1,0 +1,395 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/simulation/modelsim
+valu
+Z1 !s110 1702169797
+!i10b 1
+!s100 nBP`;:n2G5:DFEWAkcEc42
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I_k;9B1cE9IA2c0gY2j<C]3
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1702162691
+8C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/alu.v
+FC:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/alu.v
+!i122 10
+L0 3 18
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1702169797.000000
+!s107 C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/alu.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules|C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/alu.v|
+!i113 1
+Z6 o-vlog01compat -work work
+Z7 !s92 -vlog01compat -work work +incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules
+Z8 tCvgOpt 0
+valu_testbench
+R1
+!i10b 1
+!s100 1zGHl99C2]cbmlF_:MVdL0
+R2
+IKQ686R:NJhVN8>zGe;8T03
+R3
+R0
+w1702169068
+8C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/alu_testbench.v
+FC:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/alu_testbench.v
+!i122 15
+L0 1 74
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/alu_testbench.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules|C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/alu_testbench.v|
+!i113 1
+R6
+R7
+R8
+vand_32bit
+Z9 !s110 1702169796
+!i10b 1
+!s100 Y:ACf2MHh5gmcIG2F=]970
+R2
+IP;CVheZ2lj64F6NP_zM283
+R3
+R0
+w1701698304
+8C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/and_32bit.v
+FC:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/and_32bit.v
+!i122 0
+Z10 L0 3 36
+R4
+r1
+!s85 0
+31
+Z11 !s108 1702169796.000000
+!s107 C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/and_32bit.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules|C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/and_32bit.v|
+!i113 1
+R6
+R7
+R8
+vcla_adder_32bit
+R9
+!i10b 1
+!s100 QSoYdMib:8<`[a_7I3FVQ0
+R2
+IUaF8[hSO=jIRHV>Uz]mOO2
+R3
+R0
+w1701770993
+8C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/cla_adder_32bit.v
+FC:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/cla_adder_32bit.v
+!i122 5
+L0 4 77
+R4
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/cla_adder_32bit.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules|C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/cla_adder_32bit.v|
+!i113 1
+R6
+R7
+R8
+vcla_adder_4bit
+R9
+!i10b 1
+!s100 WNVC<EPNDcOCeMY];L0HK1
+R2
+IT:lJGYM2B?@7WN4:DM;L^1
+R3
+R0
+w1701771099
+8C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/cla_adder_4bit.v
+FC:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/cla_adder_4bit.v
+!i122 4
+L0 4 59
+R4
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/cla_adder_4bit.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules|C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/cla_adder_4bit.v|
+!i113 1
+R6
+R7
+R8
+vcla_sub_32bit
+R9
+!i10b 1
+!s100 Be@I9]36QE10Q:eHN17O^0
+R2
+IQ`5n27DMe`;38Nl0oO6k51
+R3
+R0
+w1701126546
+8C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/cla_sub_32bit.v
+FC:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/cla_sub_32bit.v
+!i122 6
+L0 4 16
+R4
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/cla_sub_32bit.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules|C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/cla_sub_32bit.v|
+!i113 1
+R6
+R7
+R8
+vless_than_32bit
+R1
+!i10b 1
+!s100 DK]eNBS0cFF<`7a4<[o[82
+R2
+I1C31:fi^8zao>E0ji7>;`0
+R3
+R0
+w1702161242
+8C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/less_than_32bit.v
+FC:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/less_than_32bit.v
+!i122 9
+L0 3 12
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/less_than_32bit.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules|C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/less_than_32bit.v|
+!i113 1
+R6
+R7
+R8
+vmod_cu
+R1
+!i10b 1
+!s100 bYE@D[@]=[WSEXMI_[VU>0
+R2
+I>:^aLEh=`:om:WQGKd5FD1
+R3
+R0
+w1702152220
+8C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mod_cu.v
+FC:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mod_cu.v
+!i122 7
+L0 2 81
+R4
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mod_cu.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules|C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mod_cu.v|
+!i113 1
+R6
+R7
+R8
+vmod_dp
+R1
+!i10b 1
+!s100 z0LMN1:nPkc?nZI<0gBE<1
+R2
+IR>9S7?nDLidIo>m3jmbFl3
+R3
+R0
+w1702152247
+8C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mod_dp.v
+FC:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mod_dp.v
+!i122 8
+L0 2 31
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mod_dp.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules|C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mod_dp.v|
+!i113 1
+R6
+R7
+R8
+vmod_fsm
+R1
+!i10b 1
+!s100 O4_Q^;X0WLKkMfH04MHO;0
+R2
+I7I^>6F6YQl7E1c:]P^J8P2
+R3
+R0
+w1702152165
+8C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mod_fsm.v
+FC:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mod_fsm.v
+!i122 14
+L0 1 35
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mod_fsm.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules|C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mod_fsm.v|
+!i113 1
+R6
+R7
+R8
+vmux32_2x1
+R1
+!i10b 1
+!s100 L6WYh5=Y8abj?m5zDUn^m2
+R2
+I4Aa^ce4[]:gBiTSJghaD63
+R3
+R0
+w1701781423
+8C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mux32_2x1.v
+FC:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mux32_2x1.v
+!i122 12
+R10
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mux32_2x1.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules|C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mux32_2x1.v|
+!i113 1
+R6
+R7
+R8
+vmux32_8x1
+R1
+!i10b 1
+!s100 _OWJXYMeAKO_jmURRTdof1
+R2
+I^0IGjj=E`b]J50Sb@[?NM2
+R3
+R0
+w1701781693
+8C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mux32_8x1.v
+FC:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mux32_8x1.v
+!i122 13
+L0 2 15
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mux32_8x1.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules|C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mux32_8x1.v|
+!i113 1
+R6
+R7
+R8
+vmux_2x1
+R1
+!i10b 1
+!s100 U_lOan]k9BE6k<aSObHN_2
+R2
+IP<RGW:E4e2F^jg29621@b2
+R3
+R0
+w1701780426
+8C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mux_2x1.v
+FC:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mux_2x1.v
+!i122 11
+L0 2 11
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mux_2x1.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules|C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/mux_2x1.v|
+!i113 1
+R6
+R7
+R8
+vnor_32bit
+R9
+!i10b 1
+!s100 2Ogo;;^h4L^z]JXLcLbFL1
+R2
+IGJWI7cIN=8Y<G4K_3M9Bc0
+R3
+R0
+w1701698609
+8C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/nor_32bit.v
+FC:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/nor_32bit.v
+!i122 3
+R10
+R4
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/nor_32bit.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules|C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/nor_32bit.v|
+!i113 1
+R6
+R7
+R8
+vor_32bit
+R9
+!i10b 1
+!s100 Lo<^:6;il]iJHLFAcD`Dn2
+R2
+IXH6N2SgI0]DZRla>iP8:j2
+R3
+R0
+w1701698546
+8C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/or_32bit.v
+FC:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/or_32bit.v
+!i122 1
+R10
+R4
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/or_32bit.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules|C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/or_32bit.v|
+!i113 1
+R6
+R7
+R8
+vxor_32bit
+R9
+!i10b 1
+!s100 lDbo=K23nMBjN7]2lQoc=2
+R2
+IdU32=DDWXOIe6]D@JidLi3
+R3
+R0
+w1701698579
+8C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/xor_32bit.v
+FC:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/xor_32bit.v
+!i122 2
+R10
+R4
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/xor_32bit.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules|C:/Users/kocse/Desktop/SefaKOC_1901042663_HW2/SefaKOC_ALU/modules/xor_32bit.v|
+!i113 1
+R6
+R7
+R8

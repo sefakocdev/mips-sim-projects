@@ -1,0 +1,8 @@
+module cla_adder_32bit(output [31:0]result, output c_out, input [31:0]a, input [31:0]b, input c_in);
+	
+	wire [1:0]c;
+
+	cla_adder_16bit cla0(result[15:0], c[1], a[15:0], b[15:0], c_in);
+	cla_adder_16bit cla1(result[31:16], c_out, a[31:16], b[31:16], c[1]);
+  
+endmodule

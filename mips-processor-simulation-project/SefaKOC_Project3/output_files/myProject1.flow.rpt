@@ -1,0 +1,160 @@
+Flow report for myProject1
+Fri Jan 19 10:48:30 2024
+Quartus Prime Version 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Flow Summary
+  3. Flow Settings
+  4. Flow Non-Default Global Settings
+  5. Flow Elapsed Time
+  6. Flow OS Summary
+  7. Flow Log
+  8. Flow Messages
+  9. Flow Suppressed Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2020  Intel Corporation. All rights reserved.
+Your use of Intel Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Intel Program License 
+Subscription Agreement, the Intel Quartus Prime License Agreement,
+the Intel FPGA IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Intel and sold by Intel or its authorized distributors.  Please
+refer to the applicable agreement for further details, at
+https://fpgasoftware.intel.com/eula.
+
+
+
++---------------------------------------------------------------------------+
+; Flow Summary                                                              ;
++-----------------------------+---------------------------------------------+
+; Flow Status                 ; Successful - Fri Jan 19 10:48:30 2024       ;
+; Quartus Prime Version       ; 20.1.1 Build 720 11/11/2020 SJ Lite Edition ;
+; Revision Name               ; myProject1                                  ;
+; Top-level Entity Name       ; mips                                        ;
+; Family                      ; Cyclone V                                   ;
+; Device                      ; 5CGXFC9E7F35C8                              ;
+; Timing Models               ; Final                                       ;
+; Logic utilization (in ALMs) ; N/A until Partition Merge                   ;
+; Total registers             ; N/A until Partition Merge                   ;
+; Total pins                  ; N/A until Partition Merge                   ;
+; Total virtual pins          ; N/A until Partition Merge                   ;
+; Total block memory bits     ; N/A until Partition Merge                   ;
+; Total PLLs                  ; N/A until Partition Merge                   ;
+; Total DLLs                  ; N/A until Partition Merge                   ;
++-----------------------------+---------------------------------------------+
+
+
++-----------------------------------------+
+; Flow Settings                           ;
++-------------------+---------------------+
+; Option            ; Setting             ;
++-------------------+---------------------+
+; Start date & time ; 01/19/2024 10:48:25 ;
+; Main task         ; Compilation         ;
+; Revision Name     ; myProject1          ;
++-------------------+---------------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------+
+; Flow Non-Default Global Settings                                                                                                                ;
++--------------------------------------+----------------------------------------+---------------+-------------+-----------------------------------+
+; Assignment Name                      ; Value                                  ; Default Value ; Entity Name ; Section Id                        ;
++--------------------------------------+----------------------------------------+---------------+-------------+-----------------------------------+
+; COMPILER_SIGNATURE_ID                ; 238300913316854.170565050522852        ; --            ; --          ; --                                ;
+; EDA_DESIGN_INSTANCE_NAME             ; NA                                     ; --            ; --          ; control_unit_testbench            ;
+; EDA_DESIGN_INSTANCE_NAME             ; NA                                     ; --            ; --          ; shift_left_2_testbench            ;
+; EDA_DESIGN_INSTANCE_NAME             ; NA                                     ; --            ; --          ; sign_extend_testbench             ;
+; EDA_DESIGN_INSTANCE_NAME             ; NA                                     ; --            ; --          ; mips_testbench                    ;
+; EDA_DESIGN_INSTANCE_NAME             ; NA                                     ; --            ; --          ; instruction_block_testbench       ;
+; EDA_DESIGN_INSTANCE_NAME             ; NA                                     ; --            ; --          ; memory_block_tb                   ;
+; EDA_DESIGN_INSTANCE_NAME             ; NA                                     ; --            ; --          ; register_block_testbench          ;
+; EDA_DESIGN_INSTANCE_NAME             ; NA                                     ; --            ; --          ; alu_control_testbench             ;
+; EDA_DESIGN_INSTANCE_NAME             ; NA                                     ; --            ; --          ; alu_testbench                     ;
+; EDA_GENERATE_FUNCTIONAL_NETLIST      ; Off                                    ; --            ; --          ; eda_board_design_timing           ;
+; EDA_GENERATE_FUNCTIONAL_NETLIST      ; Off                                    ; --            ; --          ; eda_board_design_boundary_scan    ;
+; EDA_GENERATE_FUNCTIONAL_NETLIST      ; Off                                    ; --            ; --          ; eda_board_design_signal_integrity ;
+; EDA_GENERATE_FUNCTIONAL_NETLIST      ; Off                                    ; --            ; --          ; eda_board_design_symbol           ;
+; EDA_NATIVELINK_SIMULATION_TEST_BENCH ; mips_testbench                         ; --            ; --          ; eda_simulation                    ;
+; EDA_OUTPUT_DATA_FORMAT               ; Verilog Hdl                            ; --            ; --          ; eda_simulation                    ;
+; EDA_SIMULATION_TOOL                  ; ModelSim-Altera (Verilog)              ; <None>        ; --          ; --                                ;
+; EDA_TEST_BENCH_ENABLE_STATUS         ; TEST_BENCH_MODE                        ; --            ; --          ; eda_simulation                    ;
+; EDA_TEST_BENCH_FILE                  ; modules/control_unit_testbench.v       ; --            ; --          ; control_unit_testbench            ;
+; EDA_TEST_BENCH_FILE                  ; modules/shift_left_2_testbench.v       ; --            ; --          ; shift_left_2_testbench            ;
+; EDA_TEST_BENCH_FILE                  ; modules/sign_extend_testbench.v        ; --            ; --          ; sign_extend_testbench             ;
+; EDA_TEST_BENCH_FILE                  ; modules/mips_testbench.v               ; --            ; --          ; mips_testbench                    ;
+; EDA_TEST_BENCH_FILE                  ; modules/instruction_block_testbench.v  ; --            ; --          ; instruction_block_testbench       ;
+; EDA_TEST_BENCH_FILE                  ; modules/memory_block_tb.v              ; --            ; --          ; memory_block_tb                   ;
+; EDA_TEST_BENCH_FILE                  ; modules/register_block_testbench.v     ; --            ; --          ; register_block_testbench          ;
+; EDA_TEST_BENCH_FILE                  ; modules/alu_control_testbench.v        ; --            ; --          ; alu_control_testbench             ;
+; EDA_TEST_BENCH_FILE                  ; modules/alu_testbench.v                ; --            ; --          ; alu_testbench                     ;
+; EDA_TEST_BENCH_MODULE_NAME           ; control_unit_testbench                 ; --            ; --          ; control_unit_testbench            ;
+; EDA_TEST_BENCH_MODULE_NAME           ; shift_left_2_testbench                 ; --            ; --          ; shift_left_2_testbench            ;
+; EDA_TEST_BENCH_MODULE_NAME           ; sign_extend_testbench                  ; --            ; --          ; sign_extend_testbench             ;
+; EDA_TEST_BENCH_MODULE_NAME           ; mips_testbench                         ; --            ; --          ; mips_testbench                    ;
+; EDA_TEST_BENCH_MODULE_NAME           ; instruction_block_testbench            ; --            ; --          ; instruction_block_testbench       ;
+; EDA_TEST_BENCH_MODULE_NAME           ; memory_block_tb                        ; --            ; --          ; memory_block_tb                   ;
+; EDA_TEST_BENCH_MODULE_NAME           ; register_block_testbench               ; --            ; --          ; register_block_testbench          ;
+; EDA_TEST_BENCH_MODULE_NAME           ; alu_control_testbench                  ; --            ; --          ; alu_control_testbench             ;
+; EDA_TEST_BENCH_MODULE_NAME           ; alu_testbench                          ; --            ; --          ; alu_testbench                     ;
+; EDA_TEST_BENCH_NAME                  ; memory_block_tb                        ; --            ; --          ; eda_simulation                    ;
+; EDA_TEST_BENCH_NAME                  ; control_unit_testbench                 ; --            ; --          ; eda_simulation                    ;
+; EDA_TEST_BENCH_NAME                  ; alu_control_testbench                  ; --            ; --          ; eda_simulation                    ;
+; EDA_TEST_BENCH_NAME                  ; sign_extend_testbench                  ; --            ; --          ; eda_simulation                    ;
+; EDA_TEST_BENCH_NAME                  ; shift_left_2_testbench                 ; --            ; --          ; eda_simulation                    ;
+; EDA_TEST_BENCH_NAME                  ; alu_testbench                          ; --            ; --          ; eda_simulation                    ;
+; EDA_TEST_BENCH_NAME                  ; instruction_block_testbench            ; --            ; --          ; eda_simulation                    ;
+; EDA_TEST_BENCH_NAME                  ; register_block_testbench               ; --            ; --          ; eda_simulation                    ;
+; EDA_TEST_BENCH_NAME                  ; mips_testbench                         ; --            ; --          ; eda_simulation                    ;
+; EDA_TIME_SCALE                       ; 1 ps                                   ; --            ; --          ; eda_simulation                    ;
+; MAX_CORE_JUNCTION_TEMP               ; 85                                     ; --            ; --          ; --                                ;
+; MIN_CORE_JUNCTION_TEMP               ; 0                                      ; --            ; --          ; --                                ;
+; PARTITION_COLOR                      ; -- (Not supported for targeted family) ; --            ; mips        ; Top                               ;
+; PARTITION_FITTER_PRESERVATION_LEVEL  ; -- (Not supported for targeted family) ; --            ; mips        ; Top                               ;
+; PARTITION_NETLIST_TYPE               ; -- (Not supported for targeted family) ; --            ; mips        ; Top                               ;
+; POWER_BOARD_THERMAL_MODEL            ; None (CONSERVATIVE)                    ; --            ; --          ; --                                ;
+; POWER_PRESET_COOLING_SOLUTION        ; 23 MM HEAT SINK WITH 200 LFPM AIRFLOW  ; --            ; --          ; --                                ;
+; PROJECT_OUTPUT_DIRECTORY             ; output_files                           ; --            ; --          ; --                                ;
+; TOP_LEVEL_ENTITY                     ; mips                                   ; myProject1    ; --          ; --                                ;
++--------------------------------------+----------------------------------------+---------------+-------------+-----------------------------------+
+
+
++----------------------------------------------------------------------------------------------------------------------------+
+; Flow Elapsed Time                                                                                                          ;
++------------------------+--------------+-------------------------+---------------------+------------------------------------+
+; Module Name            ; Elapsed Time ; Average Processors Used ; Peak Virtual Memory ; Total CPU Time (on all processors) ;
++------------------------+--------------+-------------------------+---------------------+------------------------------------+
+; Analysis & Elaboration ; 00:00:05     ; 1.0                     ; 4777 MB             ; 00:00:07                           ;
+; Total                  ; 00:00:05     ; --                      ; --                  ; 00:00:07                           ;
++------------------------+--------------+-------------------------+---------------------+------------------------------------+
+
+
++--------------------------------------------------------------------------------------+
+; Flow OS Summary                                                                      ;
++------------------------+------------------+------------+------------+----------------+
+; Module Name            ; Machine Hostname ; OS Name    ; OS Version ; Processor type ;
++------------------------+------------------+------------+------------+----------------+
+; Analysis & Elaboration ; EXPECTO          ; Windows 10 ; 10.0       ; x86_64         ;
++------------------------+------------------+------------+------------+----------------+
+
+
+------------
+; Flow Log ;
+------------
+quartus_map --read_settings_files=on --write_settings_files=off myProject1 -c myProject1 --analysis_and_elaboration
+
+
+

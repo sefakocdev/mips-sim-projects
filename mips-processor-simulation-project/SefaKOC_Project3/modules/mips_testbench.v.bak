@@ -1,0 +1,69 @@
+
+
+module mips_testbench();
+
+  reg clock;
+  reg [31:0] memory [0:1023];  // Define memory with 1024 locations
+  reg [31:0] instructions [0:31];  // Define instruction memory with 32 locations
+  reg [31:0] registers [0:31];  // Define registers with 32 locations
+
+  // Instantiate MIPS module
+  mips uut (
+    .clock(clock)
+  );
+
+  // Instantiate a clock generator (you can replace this with your own clock generation module)
+  always #5 clock = ~clock;
+
+  // Initialize memory, instructions, and registers
+  initial begin
+    // Initialize memory
+    $readmemb("memory.mem", memory);
+
+    // Initialize instructions
+    $readmemb("instructions.mem", instructions);
+
+    // Initialize registers (you may modify this based on your initial register values)
+    for (int i = 0; i < 32; i = i + 1) begin
+      registers[i] = 0;
+    end
+
+    // Reset and start simulation
+    clock = 0;
+    reset();
+    run_test();
+  end
+
+  // Test reset functionality
+  task reset();
+    #10;
+    $display("Resetting the MIPS processor");
+    // Add any additional reset logic here if needed
+  endtask
+
+  // Test MIPS processor with a simple program
+  task run_test();
+    #10;
+    $display("Running the MIPS processor test");
+
+    // Load your MIPS program into instruction memory (modify based on your program)
+    instructions[0] = 32'h8C230000;  // Example: addi $v0, $zero, 0
+
+    // Execute the MIPS processor for a few clock cycles
+    repeat (10) begin
+      #10;
+    end
+
+    // Display final register values
+    $display("Final Register Values:");
+    for (int i = 0; i < 32; i = i + 1) begin
+      $display("Register[%0d] = %h", i, registers[i]);
+    end
+
+    // Add additional tests as needed
+
+    // Finish simulation
+    $stop;
+  endtask
+
+endmodule

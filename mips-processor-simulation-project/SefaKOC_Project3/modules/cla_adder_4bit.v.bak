@@ -1,0 +1,13 @@
+// 4 bit carry look ahead adder
+
+module cla_adder_4bit(output result, prop, gen, input a, b, c_in);
+	
+	wire sum1, c1_out, c2_out;
+	
+	xor xor0(prop, a, b);
+	xor xor1(result, prop, c_in);
+	
+	
+	and and0(gen, a, b);
+
+endmodule

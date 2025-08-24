@@ -1,0 +1,12 @@
+// 32 bit xor
+
+module xor_32bit(output [31:0] result, input[31:0] a, b);
+	
+	genvar i;
+	generate
+		for (i = 0; i < 32; i = i + 1) begin : gen_or
+			or(result[i], a[i], b[i]);
+		end
+	endgenerate
+
+endmodule

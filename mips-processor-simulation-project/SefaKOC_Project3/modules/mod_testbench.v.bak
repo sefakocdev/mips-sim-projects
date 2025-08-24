@@ -1,0 +1,37 @@
+// mod testbench
+module mod_testbench();
+
+  reg [31:0] a;
+  reg [31:0] b;
+  reg CLK;
+  reg reset;
+  wire result;
+
+  parameter TIME_DELAY = 5;
+
+mod mod0(
+	.a(a),
+	.b(b),
+	.reset(reset),
+	.CLK(CLK),
+	.s(ws),
+	.result(result)
+);
+
+
+	initial begin
+		#0 a = 0; b = 0;
+		#TIME_DELAY $display("32bit less than -> time: %0t,  %d - %d	=> slt=%d", $time, a, b, slt);
+
+		#TIME_DELAY a = 6543; b = 19;
+		#TIME_DELAY $display("32bit less than -> time: %0t,  %d - %d	=> slt=%d", $time, a, b, slt);
+		
+	
+		#TIME_DELAY a = 2023; b = 4560;
+		#TIME_DELAY $display("32bit less than -> time: %0t,  %d - %d	=> slt=%d", $time, a, b, slt);
+		
+		#TIME_DELAY a = 12345; b = 12345;
+		#TIME_DELAY $display("32bit less than -> time: %0t,  %d - %d	=> slt=%d", $time, a, b, slt);
+		end
+
+endmodule

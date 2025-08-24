@@ -1,0 +1,12 @@
+
+
+module instruction_block (
+    output reg [31:0] instruction,
+    input [31:0] pc
+);
+    always_comb begin
+        // Replace the following with the actual logic for generating the instruction based on the program counter (pc)
+        // This is just a placeholder
+        instruction = pc + 4; // For example, you might increment the program counter to get the instruction
+    end
+endmodule

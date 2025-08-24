@@ -1,0 +1,29 @@
+`define DELAY 20
+module mux_2x1_testbench(); 
+reg a, b;
+reg s;
+wire res;
+
+mux_2x1 _2_mux(a, b, s, res);
+
+initial begin
+a = 1'b1; b = 1'b0; s = 1'd0;
+#`DELAY;
+a = 1'b0; b = 1'b1; s = 1'd1;
+#`DELAY;
+a = 1'b0; b = 1'b0; s = 1'd0;
+#`DELAY;
+a = 1'b0; b = 1'b0; s = 1'd1;
+#`DELAY;
+a = 1'b1; b = 1'b1; s = 1'd1;
+#`DELAY;
+a = 1'b1; b = 1'b1; s = 1'd0;
+end
+ 
+ 
+initial
+begin
+$monitor("time = %2d, a =%b, b=%b, s=%b, res=%b", $time, a, b, s, res);
+end
+ 
+endmodule

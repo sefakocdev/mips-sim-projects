@@ -1,0 +1,38 @@
+`define DELAY 20
+module mux32_8x1_testbench;
+
+reg [31:0] a,b,c,d,e,f,g,h;
+reg [2:0] s;
+wire [31:0] res;
+
+
+mux32_8x1 mux32_8x1_0(res,a,b,c,d,e,f,g,h,s);
+
+
+
+initial begin
+a = 'd10; b = 'd20; c = 'd30; d = 'd40; e = 'd50; f = 'd60; g = 'd70; h = 'd80; s = 3'b000;
+#`DELAY;
+a = 'd10; b = 'd20; c = 'd30; d = 'd40; e = 'd50; f = 'd60; g = 'd70; h = 'd80; s = 3'b001;
+#`DELAY;
+a = 'd10; b = 'd20; c = 'd30; d = 'd40; e = 'd50; f = 'd60; g = 'd70; h = 'd80; s  = 3'b010;
+#`DELAY;
+a = 'd10; b = 'd20; c = 'd30; d = 'd40; e = 'd50; f = 'd60; g = 'd70; h = 'd80; s = 3'b011;
+#`DELAY;
+a = 'd10; b = 'd20; c = 'd30; d = 'd40; e = 'd50; f = 'd60; g = 'd70; h = 'd80; s = 3'b100;
+#`DELAY;
+a = 'd10; b = 'd20; c = 'd30; d = 'd40; e = 'd50; f = 'd60; g = 'd70; h = 'd80; s = 3'b101;
+#`DELAY;
+a = 'd10; b = 'd20; c = 'd30; d = 'd40; e = 'd50; f = 'd60; g = 'd70; h = 'd80; s = 3'b110;
+#`DELAY;
+a = 'd10; b = 'd20; c = 'd30; d = 'd40; e = 'd50; f = 'd60; g = 'd70; h = 'd80; s = 3'b111;
+
+end
+ 
+ 
+initial
+begin
+$monitor("time=%2d, a=%d, b=%d, c=%d, d=%d, e=%d, f=%d, g=%d, h=%d,s=%d, res=%d", $time, a, b,c,d,e,f,g,h,s,res);
+end
+ 
+endmodule

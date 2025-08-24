@@ -1,0 +1,24 @@
+module and_32bit_testbench();
+
+  reg [31:0] a;
+  reg [31:0] b;
+  wire [31:0] result;
+
+  and_32bit and_inst (
+    .result(result),
+    .a(a),
+    .b(b)
+  );
+
+  initial begin
+    // Iterate through all possible combinations of a, b, and c_in
+    for (int i = 0; i < 32; i = i + 1) begin
+      a = i;         // Assign current loop index to a
+      b = 32 - i - 1; // Assign complement of loop index to b
+      #5 $display("and_32bit -> time: %0t, a = %b, b = %b => result = %b", $time, a, b, result);
+    end
+    // Add more test cases as needed
+    $finish;
+  end
+
+endmodule

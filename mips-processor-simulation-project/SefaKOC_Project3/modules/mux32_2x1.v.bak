@@ -1,0 +1,22 @@
+
+
+module mux32_2x1(
+  output [31:0] R,
+  input [31:0] A,
+  input [31:0] B,
+  input S
+);
+
+genvar i;
+generate
+  for (i = 0; i < 32; i = i + 1) begin : gen_mux
+    _2_input_mux mux_inst (
+      .R(R[i]),
+      .A(A[i]),
+      .B(B[i]),
+      .S(S)
+    );
+  end
+endgenerate
+
+endmodule
